@@ -22,13 +22,13 @@
 
 ## Screenshots 📸
 
-![Homepage1](assets/media/home-page1.png) 
+![Homepage1](public/assets/media/home-page1.png) 
 
-![Homepage2](assets/media/home-page2.png)  
+![Homepage2](public/assets/media/home-page2.png)  
 
-![Product Page](assets/media/product-page.png)  
+![Product Page](public/assets/media/product-page.png)  
 
-![Responsive View](assets/media/responsive.png)  
+![Product Page](public/assets/media/product-page2.png)  
 
 ---
 
