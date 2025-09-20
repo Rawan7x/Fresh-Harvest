@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader&display=swap");
+
+body {
+  font-family: "Newsreader", serif !important;
+}
+
+h1 {
+  font-weight: 20 !important;
+}
+
+.btn {
+  background-color: #426b1f;
+  color: #fff;
+  box-shadow: 0 0 8px 0px #426b1f;
+}
+.btn:hover {
+  color: #fff;
+  box-shadow: 0 0 5px 5px #426b1f;
+}
+
+.browser-btn {
+  margin-top: 2rem;
+}
+
+.navbar-brand {
+  color: #426b1f !important;
+  font-size: x-large !important;
+}
+
+.nav-link {
+  color: #000;
+}
+.nav-link:hover {
+  color: #426b1f;
+}
+.sec {
+  margin-top: 180px !important;
+  margin-bottom: 290px !important;
+  align-items: center !important;
+}
+.sect {
+  margin-top: 140px !important;
+  margin-bottom: 200px !important;
+  padding-left: 200px;
+  padding-right: 400px;
+  align-items: center !important;
+}
+.sect img {
+  margin-left: 100px;
+  border-radius: 5px;
+  box-shadow: 0 0 3px 2px #ffffff;
+}
+
+.sect p {
+  margin-left: 100px;
+}
+.image-container {
+  text-align: center;
+}
+
+.caption {
+  font-size: 14px;
+  color: #000;
+  margin-top: 8px;
+  letter-spacing: -0.01em;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #426b1f; 
+  color: #fff;
+  padding: 2rem 0;
+  font-family: "Newsreader", serif;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Footer links */
+.site-footer .footer-links {
+  margin-top: 10px;
+  padding: 0;
+}
+
+.site-footer .footer-links li {
+  margin: 5px 0; 
+}
+
+.site-footer .footer-links a {
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.site-footer .footer-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #fff;
+  transition: width 0.3s ease;
+}
+
+.site-footer .footer-links a:hover::after {
+  width: 100%;
+}
+
+
+.site-footer .footer-social {
+  color: #fff;
+  margin-right: 10px;
+  transition: color 0.3s;
+}
+
+.site-footer .footer-social:hover {
+  color: #e0e0d1;
+}
+
+.site-footer .form-control {
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+.site-footer .btn {
+  background-color: #fff;
+  color: #426b1f;
+  border: none;
+}
+
+.site-footer .btn:hover {
+  background-color: #e0e0d1;
+  color: #426b1f;
+}
